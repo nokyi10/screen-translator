@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Anthropic API 키"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/apiKey"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="sk-ant-..."
+            android:inputType="textPassword"
+            android:importantForAutofill="no" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="번역할 언어"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/targetLang"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="한국어"
+            android:inputType="text"
+            android:importantForAutofill="no" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="모드"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/modeGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/modeManga"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="만화 (말풍선 위에 표시)" />
+
+            <RadioButton
+                android:id="@+id/modeNovel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:text="소설 (아래 패널)" />
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="모델"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/modelGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/modelHaiku"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Haiku (빠름·저렴)" />
+
+            <RadioButton
+                android:id="@+id/modelSonnet"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:text="Sonnet (더 자연스러움)" />
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/startButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="번역 시작" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:lineSpacingExtra="4dp"
+            android:text="사용법\n• 시작하면 화면에 '번역' 버튼이 떠요. 끌어서 옮길 수 있어요.\n• 탭: 지금 화면 번역 / 번역이 떠 있으면 숨기기\n• 길게 누르기: 자동 모드 켜기·끄기 (페이지가 바뀌면 알아서 번역)\n• 종료는 알림의 '중지'를 누르세요." />
+    </LinearLayout>
+</ScrollView>
